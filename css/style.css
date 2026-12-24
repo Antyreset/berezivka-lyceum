@@ -787,6 +787,33 @@ footer strong { color: #fff; }
   padding: 10px 12px 10px 26px;
   color: var(--navy);
 }
+ /* Стрілочка для освітніх профілів */
+.mobile-nav-links > details > summary {
+  position: relative;
+  padding-right: 45px;
+  list-style: none;
+}
+
+.mobile-nav-links > details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.mobile-nav-links > details > summary::after {
+  content: "⌄";
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gold);
+  font-size: 1.6rem;
+  font-weight: 700;
+  transition: transform 0.2s ease;
+}
+
+/* Поворот стрілочки при відкритті */
+.mobile-nav-links > details[open] > summary::after {
+  transform: translateY(-50%) rotate(180deg);
+}
 }
 
 /* Телефон */
