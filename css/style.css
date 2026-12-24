@@ -741,10 +741,28 @@ footer strong { color: #fff; }
   .topbar { padding: 8px 0; }
   .topbar .container { align-items: flex-start; flex-direction: column; gap: 3px; }
   .topbar span:last-child { color: var(--gold-soft); }
-  .nav { min-height: auto; padding: 12px 0; }
-  .brand { min-width: 0; gap: 14px; }
-  .site-logo { width: 78px; height: 78px; }
-  .brand strong { font-size: 1.28rem; }
+   .nav {
+  min-height: auto;
+  padding: 10px 0;
+  gap: 8px;
+}
+
+.brand {
+  min-width: 0;
+  max-width: 100%;
+  gap: 8px;
+}
+
+.site-logo {
+  width: 54px;
+  height: 54px;
+}
+
+.brand strong {
+  font-size: 0.75rem;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
   .brand small { margin-top: 4px; font-size: .78rem; }
   .profile-map-inner { display: block; width: 100%; }
   .profile-map-heading { padding: 11px 14px 8px; border-right: 0; border-bottom: 1px solid rgba(212,167,44,.35); }
