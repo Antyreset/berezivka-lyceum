@@ -1386,36 +1386,3 @@ footer strong { color: #fff; }
 
   .about-hero-inner {
     grid-template-
-
-/* Адаптивна навігація: зберігаємо десктоп, додаємо мобільне меню */
-.menu-toggle { display: none; }
-.menu-dropdown-title { border: 0; background: transparent; font: inherit; font-weight: inherit; text-align: left; }
-.menu-dropdown-title:focus-visible, .menu-toggle:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
-@media (min-width: 961px) {
-  .menu-dropdown-title { white-space: nowrap; }
-}
-@media (max-width: 960px) {
-  .site-header .nav { position: relative; min-width: 0; gap: 12px; }
-  .site-header .brand { min-width: 0; flex: 1 1 auto; }
-  .site-header .brand-text { min-width: 0; }
-  .site-header .brand strong { font-size: clamp(.78rem, 2.5vw, 1.12rem); overflow-wrap: anywhere; }
-  .menu-toggle { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 8px; padding: 10px 12px; border: 1px solid var(--gold); border-radius: 10px; background: #fff; color: var(--navy); font: 700 .95rem Georgia, serif; cursor: pointer; }
-  .menu-toggle span:first-child { font-size: 1.4rem; line-height: 1; }
-  .site-header .menu { display: none; position: absolute; top: 100%; left: 0; right: 0; max-height: calc(100dvh - 115px); overflow-y: auto; padding: 10px 16px 16px; background: #fffdf9; border: 1px solid var(--line); border-radius: 0 0 14px 14px; box-shadow: var(--shadow); flex-direction: column; align-items: stretch; gap: 0; font-size: 1rem; }
-  .site-header .menu.is-open { display: flex; }
-  .site-header .menu li { flex-shrink: 1; }
-  .site-header .menu a, .site-header .menu-dropdown-title { width: 100%; padding: 12px 6px; }
-  .site-header .menu-dropdown-title::before { right: 8px; }
-  .site-header .submenu { display: none; position: static; min-width: 0; width: 100%; padding: 4px 0 4px 12px; border-left: 3px solid var(--gold); border-radius: 0; box-shadow: none; opacity: 1; visibility: visible; transform: none; transition: none; }
-  .site-header .menu-dropdown:hover .submenu, .site-header .menu-dropdown:focus-within .submenu { display: none; }
-  .site-header .menu-dropdown.is-open .submenu, .site-header .menu-dropdown.is-open:hover .submenu, .site-header .menu-dropdown.is-open:focus-within .submenu { display: block; }
-  .site-header .menu .submenu a { white-space: normal; padding: 10px 8px; }
-}
-@media (max-width: 640px) {
-  .site-header .site-logo { width: 58px; height: 58px; }
-  .site-header .brand { gap: 8px; }
-  .site-header .brand strong { font-size: clamp(.65rem, 2.7vw, .9rem); line-height: 1.15; }
-  .menu-toggle { padding: 9px; }
-  .menu-toggle-label { display: none; }
-  .site-header .menu { max-height: calc(100dvh - 85px); }
-}
