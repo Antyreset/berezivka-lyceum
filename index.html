@@ -1,7 +1,7 @@
   <!DOCTYPE html>
 <html lang="uk">
 
-<head>
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -70,7 +70,11 @@
       </a>
 
 
-      <ul class="menu">
+      <button class="menu-toggle" type="button" aria-controls="primary-menu" aria-expanded="false" aria-label="Відкрити меню">
+        <span aria-hidden="true">☰</span><span class="menu-toggle-label">Меню</span>
+      </button>
+
+      <ul class="menu" id="primary-menu">
 
         <li>
           <a href="index.html">Головна</a>
@@ -82,11 +86,11 @@
 
         <li class="menu-dropdown">
 
-          <span class="menu-dropdown-title">
+          <button class="menu-dropdown-title" type="button" aria-expanded="false" aria-controls="profiles-submenu">
             Освітні профілі
-          </span>
+          </button>
 
-          <ul class="submenu">
+          <ul class="submenu" id="profiles-submenu">
 
             <li>
               <a href="pages/it.html">
@@ -1014,6 +1018,50 @@
 
     });
 
+  </script>
+
+
+  <script>
+    (() => {
+      const toggle = document.querySelector('.menu-toggle');
+      const menu = document.getElementById('primary-menu');
+      const profileButton = document.querySelector('.menu-dropdown-title');
+      const dropdown = document.querySelector('.menu-dropdown');
+      if (!toggle || !menu || !profileButton || !dropdown) return;
+      const mobile = window.matchMedia('(max-width: 960px)');
+      const closeMenu = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Відкрити меню');
+        menu.classList.remove('is-open');
+        dropdown.classList.remove('is-open');
+        profileButton.setAttribute('aria-expanded', 'false');
+      };
+      toggle.addEventListener('click', () => {
+        const open = toggle.getAttribute('aria-expanded') !== 'true';
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Закрити меню' : 'Відкрити меню');
+        menu.classList.toggle('is-open', open);
+        if (!open) {
+          dropdown.classList.remove('is-open');
+          profileButton.setAttribute('aria-expanded', 'false');
+        }
+      });
+      profileButton.addEventListener('click', () => {
+        const open = profileButton.getAttribute('aria-expanded') !== 'true';
+        profileButton.setAttribute('aria-expanded', String(open));
+        dropdown.classList.toggle('is-open', open);
+      });
+      menu.addEventListener('click', event => {
+        if (mobile.matches && event.target.closest('a')) closeMenu();
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape') closeMenu();
+      });
+      document.addEventListener('click', event => {
+        if (mobile.matches && !event.target.closest('.nav')) closeMenu();
+      });
+      mobile.addEventListener('change', closeMenu);
+    })();
   </script>
 
 </body>
