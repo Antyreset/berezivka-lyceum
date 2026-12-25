@@ -895,7 +895,12 @@ footer strong { color: #fff; }
     min-height: auto;
   }
 }
-
+/* Приховуємо мобільне меню на десктопі */
+@media (min-width: 961px) {
+  .mobile-nav {
+    display: none;
+  }
+}
 
 
  
