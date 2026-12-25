@@ -632,3 +632,21 @@
     text-align: center;
   }
 }
+/* Адаптація секцій "Про ліцей" */
+@media (max-width: 960px) {
+  #about .about-grid,
+  .values-grid,
+  .about-feature-grid,
+  .documents-grid,
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #about .about-grid > *,
+  .values-grid > *,
+  .about-feature-grid > *,
+  .documents-grid > *,
+  .contact-grid > * {
+    min-width: 0;
+  }
+}
