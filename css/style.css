@@ -401,7 +401,8 @@ img { display: block; max-width: 100%; }
   gap: 48px;
 }
 
-.home-hero .hero-card img {
+.home-hero .hero-card img,
+.about-hero .hero-card img{
   width: 100%;
   height: 360px;
   object-fit: cover;
