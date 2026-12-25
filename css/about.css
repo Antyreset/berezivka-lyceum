@@ -1,1 +1,599 @@
+/* =========================================================
+   СТОРІНКА "ПРО ЛІЦЕЙ"
+   ========================================================= */
 
+
+/* ===== HERO "ПРО ЛІЦЕЙ" ===== */
+
+.about-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 82px 0;
+  color: #fff;
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(212,167,44,.17),
+      transparent 31%
+    ),
+    linear-gradient(
+      120deg,
+      var(--navy-dark),
+      var(--navy) 62%,
+      #214d7c
+    );
+}
+
+.about-hero::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  right: -100px;
+  top: -160px;
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 55px rgba(255,255,255,.035),
+    0 0 0 110px rgba(255,255,255,.025);
+}
+
+.about-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-hero-content {
+  max-width: 650px;
+}
+
+.about-hero h1 {
+  max-width: 700px;
+  margin: 14px 0 22px;
+  font-size: clamp(2.7rem,5vw,4.8rem);
+}
+
+.about-hero p {
+  max-width: 650px;
+  margin: 0;
+  color: #e3ebf4;
+  font-size: 1.08rem;
+}
+
+.about-hero-image {
+  position: relative;
+}
+
+.about-hero-image::before {
+  content: "";
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  width: 70%;
+  height: 70%;
+  border-top: 3px solid var(--gold);
+  border-right: 3px solid var(--gold);
+  border-radius: 0 var(--radius) 0 0;
+}
+
+.about-hero-image img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: 0 28px 65px rgba(0,0,0,.26);
+}
+
+
+/* ===== МАПА СТОРІНКИ "ПРО ЛІЦЕЙ" ===== */
+
+/*
+   У профілях .profile-map використано складнішу структуру
+   з іконками. Тут HTML простіший, тому перевизначаємо
+   лише внутрішню побудову мапи.
+*/
+
+.about-hero + .profile-map .profile-map-inner {
+  min-height: 86px;
+  display: flex;
+  align-items: stretch;
+}
+
+.about-hero + .profile-map .profile-map-heading {
+  flex: 0 0 190px;
+}
+
+.about-hero + .profile-map a {
+  position: relative;
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 105px;
+  padding: 20px 12px;
+
+  color: var(--navy);
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: .95rem;
+  font-weight: 700;
+
+  transition:
+    color .25s ease,
+    background .25s ease;
+}
+
+.about-hero + .profile-map a:not(:last-child)::after {
+  content: "";
+  position: absolute;
+
+  right: 0;
+  top: 22px;
+  bottom: 22px;
+
+  width: 1px;
+
+  background: rgba(212,167,44,.4);
+}
+
+.about-hero + .profile-map a::before {
+  content: "";
+  position: absolute;
+
+  left: 28%;
+  right: 28%;
+  bottom: 0;
+
+  height: 4px;
+
+  border-radius: 5px 5px 0 0;
+  background: var(--gold);
+
+  transform: scaleX(0);
+  transition: transform .25s ease;
+}
+
+.about-hero + .profile-map a:hover {
+  color: var(--blue);
+  background: rgba(246,232,181,.28);
+}
+
+.about-hero + .profile-map a:hover::before {
+  transform: scaleX(1);
+}
+
+
+/* ===== ЗАГОЛОВКИ СЕКЦІЙ ABOUT ===== */
+
+.section-heading {
+  max-width: 790px;
+  margin-bottom: 42px;
+}
+
+.section-heading h2 {
+  margin: 8px 0 14px;
+
+  color: var(--navy);
+
+  font-size: clamp(2rem,4vw,3.25rem);
+}
+
+.section-heading p {
+  max-width: 720px;
+  margin: 0;
+
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+
+
+/* ===== СВІТЛІ СЕКЦІЇ ===== */
+
+.section-soft {
+  background: #efe9de;
+  border-top: 1px solid #e1d9ca;
+  border-bottom: 1px solid #e1d9ca;
+}
+
+
+/* ===== ХТО МИ ===== */
+
+/*
+   .about-grid уже існує вище у головному CSS.
+   Тут уточнюємо його тільки для структури About.
+*/
+
+#about .about-grid {
+  grid-template-columns: .9fr 1.1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.about-text h3 {
+  margin: 0 0 20px;
+
+  color: var(--navy);
+
+  font-size: 1.75rem;
+}
+
+.about-text p {
+  margin: 0 0 17px;
+  color: var(--muted);
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+.about-photo {
+  position: relative;
+  padding: 0 0 18px 18px;
+}
+
+.about-photo::before {
+  content: "";
+  position: absolute;
+
+  left: 0;
+  bottom: 0;
+
+  width: 64%;
+  height: 68%;
+
+  background: var(--gold);
+  border-radius: var(--radius);
+}
+
+.about-photo img {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  height: 410px;
+  object-fit: cover;
+
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+
+/* ===== МІСІЯ ===== */
+
+#mission .section-heading {
+  position: relative;
+
+  max-width: 900px;
+
+  margin: 0 auto;
+  padding: 48px 55px;
+
+  text-align: center;
+
+  background: #fff;
+
+  border: 1px solid #ded8cd;
+  border-top: 4px solid var(--gold);
+
+  border-radius: var(--radius);
+
+  box-shadow: var(--shadow);
+}
+
+#mission .section-heading p {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#mission .section-heading::before {
+  content: "“";
+
+  position: absolute;
+
+  top: 4px;
+  left: 25px;
+
+  color: rgba(212,167,44,.20);
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 7rem;
+  line-height: 1;
+}
+
+
+/* ===== ЦІННОСТІ ===== */
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+}
+
+.value-card {
+  position: relative;
+  overflow: hidden;
+
+  min-height: 265px;
+
+  padding: 29px 27px;
+
+  background: var(--card);
+
+  border: 1px solid #ded8cd;
+  border-radius: var(--radius);
+
+  box-shadow: 0 12px 34px rgba(23,54,93,.08);
+
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease,
+    border-color .2s ease;
+}
+
+.value-card::after {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: 4px;
+
+  background: var(--gold);
+
+  transform: scaleX(.25);
+  transform-origin: left;
+
+  transition: transform .25s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+
+  border-color: rgba(212,167,44,.6);
+
+  box-shadow: var(--shadow);
+}
+
+.value-card:hover::after {
+  transform: scaleX(1);
+}
+
+.value-number {
+  display: block;
+
+  margin-bottom: 22px;
+
+  color: var(--gold);
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.value-card h3 {
+  margin: 0 0 12px;
+
+  color: var(--navy);
+
+  font-size: 1.3rem;
+}
+
+.value-card p {
+  margin: 0;
+
+  color: var(--muted);
+
+  font-size: .94rem;
+}
+
+
+/* ===== ОСВІТНІ МОЖЛИВОСТІ ===== */
+
+.about-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.about-feature {
+  padding: 30px;
+
+  background: #fff;
+
+  border: 1px solid #ddd6c8;
+  border-radius: 18px;
+
+  box-shadow: 0 12px 34px rgba(23,54,93,.07);
+
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease;
+}
+
+.about-feature:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.about-feature::before {
+  content: "";
+
+  display: block;
+
+  width: 44px;
+  height: 4px;
+
+  margin-bottom: 21px;
+
+  background: var(--gold);
+  border-radius: 4px;
+}
+
+.about-feature h3 {
+  margin: 0 0 12px;
+
+  color: var(--navy);
+
+  font-size: 1.28rem;
+}
+
+.about-feature p {
+  margin: 0;
+
+  color: var(--muted);
+
+  font-size: .94rem;
+}
+
+.section-action {
+  margin-top: 34px;
+}
+
+
+/* ===== ДОКУМЕНТИ ===== */
+
+.documents-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 18px;
+}
+
+.document-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  min-height: 110px;
+
+  padding: 21px 23px;
+
+  background: #fff;
+
+  border: 1px solid #ded8cd;
+  border-radius: 18px;
+
+  box-shadow: 0 10px 28px rgba(23,54,93,.06);
+
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease,
+    border-color .2s ease;
+}
+
+.document-card:hover {
+  transform: translateY(-4px);
+
+  border-color: var(--gold);
+
+  box-shadow: var(--shadow);
+}
+
+.document-type {
+  flex: 0 0 62px;
+
+  height: 62px;
+
+  display: grid;
+  place-items: center;
+
+  color: #fff;
+  background: var(--navy);
+
+  border-radius: 14px;
+
+  font-size: .75rem;
+  font-weight: 900;
+  letter-spacing: .08em;
+}
+
+.document-content h3 {
+  margin: 0 0 5px;
+
+  color: var(--navy);
+
+  font-size: 1.16rem;
+}
+
+.document-content span {
+  color: var(--gold-dark);
+
+  font-size: .87rem;
+  font-weight: 800;
+}
+
+.documents-note {
+  max-width: 720px;
+
+  margin: 26px 0 0;
+
+  color: var(--muted);
+
+  font-size: .9rem;
+  font-style: italic;
+}
+
+
+/* ===== КОНТАКТИ ===== */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.contact-card {
+  position: relative;
+
+  min-height: 160px;
+
+  padding: 28px;
+
+  background: #fff;
+
+  border: 1px solid #ded8cd;
+  border-radius: var(--radius);
+
+  box-shadow: 0 10px 30px rgba(23,54,93,.06);
+}
+
+.contact-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 28px;
+
+  width: 45px;
+  height: 4px;
+
+  background: var(--gold);
+}
+
+.contact-card h3 {
+  margin: 6px 0 13px;
+
+  color: var(--navy);
+
+  font-size: 1.24rem;
+}
+
+.contact-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+
+/* =========================================================
+   ABOUT — АДАПТАЦІЯ
+   ========================================================= */
