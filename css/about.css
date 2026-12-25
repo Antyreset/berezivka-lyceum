@@ -597,3 +597,19 @@
 /* =========================================================
    ABOUT — АДАПТАЦІЯ
    ========================================================= */
+/* Планшетна адаптація головного фото */
+@media (max-width: 960px) {
+  .about-hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .about-hero-inner > * {
+    min-width: 0;
+  }
+
+  .about-hero .hero-card {
+    width: 100%;
+    min-width: 0;
+  }
+}
