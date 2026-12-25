@@ -613,16 +613,22 @@
     min-width: 0;
   }
 }
-/* Мобільна адаптація меню сторінки */
+/* Мобільна адаптація меню "Про ліцей" */
 @media (max-width: 640px) {
-  .profile-map-inner {
-    grid-template-columns: minmax(0, 1fr);
+  .about-hero + .profile-map .profile-map-inner {
+    display: flex;
+    flex-wrap: wrap;
+    min-width: 0;
   }
 
-  .profile-map-menu {
+  .about-hero + .profile-map .profile-map-heading {
+    flex: 0 0 100%;
+  }
+
+  .about-hero + .profile-map a {
+    flex: 1 1 calc(50% - 12px);
     min-width: 0;
-    width: 100%;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    overflow-x: visible;
+    box-sizing: border-box;
+    text-align: center;
   }
 }
