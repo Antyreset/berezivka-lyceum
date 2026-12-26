@@ -434,15 +434,14 @@ h1 { max-width: 840px; margin: 14px 0 22px; font-size: clamp(2.65rem,6vw,5.6rem)
   background: rgba(255,255,255,.06);
 }
 
-  .polis-hero .hero-card {
-   outline: 5px solid red !important;
-   height: 480px;
+ .profile-hero .hero-card {
+  height: 480px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.polis-hero .profile-emblem {
+.profile-hero .profile-emblem {
   display: block;
   width: auto;
   max-width: 100%;
