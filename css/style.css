@@ -412,6 +412,13 @@ img { display: block; max-width: 100%; }
 h1,h2,h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.12; }
 h1 { max-width: 840px; margin: 14px 0 22px; font-size: clamp(2.65rem,6vw,5.6rem); }
 .hero p { max-width: 720px; color: #e3ebf4; font-size: 1.12rem; }
+.profile-hero .profile-subtitle {
+  margin: 0 0 18px;
+  color: #f2cf69;
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
 .hero-card {
   position: relative;
