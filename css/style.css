@@ -435,7 +435,8 @@ h1 { max-width: 840px; margin: 14px 0 22px; font-size: clamp(2.65rem,6vw,5.6rem)
 }
 
   .polis-hero .hero-card {
-  height: 480px;
+   outline: 5px solid red !important;
+   height: 480px;
   display: flex;
   align-items: center;
   justify-content: center;
