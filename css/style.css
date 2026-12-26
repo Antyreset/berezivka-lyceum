@@ -434,6 +434,14 @@ h1 { max-width: 840px; margin: 14px 0 22px; font-size: clamp(2.65rem,6vw,5.6rem)
   background: rgba(255,255,255,.06);
 }
 
+.hero-card .profile-emblem {
+  display: block;
+  width: 75%;
+  max-width: 420px;
+  height: auto;
+  margin: 0 auto;
+}
+
 /* Секції */
 section { padding: 82px 0; scroll-margin-top: 160px; }
 .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 28px; margin-bottom: 34px; }
