@@ -451,12 +451,12 @@ h1 { max-width: 840px; margin: 14px 0 22px; font-size: clamp(2.65rem,6vw,5.6rem)
   justify-content: center;
 }
  @media (min-width: 961px) {
-  .profile-hero .hero-card {
-  width: fit-content;
+   .profile-hero .hero-card {
+  width: 440px;
+  max-width: 100%;
   height: auto;
   padding: 12px;
 }
-
   .profile-hero .profile-emblem {
   width: 100%;
   max-width: 100%;
