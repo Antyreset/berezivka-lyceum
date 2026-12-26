@@ -434,11 +434,13 @@ h1 { max-width: 840px; margin: 14px 0 22px; font-size: clamp(2.65rem,6vw,5.6rem)
   background: rgba(255,255,255,.06);
 }
 
-.hero-card .profile-emblem {
+ .hero-card .profile-emblem {
   display: block;
-  width: 75%;
+  width: 100%;
   max-width: 420px;
+  max-height: 440px;
   height: auto;
+  object-fit: contain;
   margin: 0 auto;
 }
 
