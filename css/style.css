@@ -461,7 +461,7 @@ h1 { max-width: 840px; margin: 14px 0 22px; font-size: clamp(2.65rem,6vw,5.6rem)
 
 @media (min-width: 961px) {
   .profile-hero .profile-emblem {
-    max-height: 400px;
+    max-height: 430px;
   }
 }
 /* Секції */
